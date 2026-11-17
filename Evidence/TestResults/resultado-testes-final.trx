@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="473eeeeb-e51e-4422-bb01-a23635e7007c" name="machts@DESKTOP-EDCGG0G 2026-11-17 09:33:45" runUser="DESKTOP-EDCGG0G\machts" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-17T09:33:45.9550720-03:00" queuing="2026-11-17T09:33:45.9550731-03:00" start="2026-11-17T09:33:41.9593344-03:00" finish="2026-11-17T09:33:51.0590979-03:00" />
+  <TestSettings name="default" id="1f4427f1-ca12-4a13-8dfd-8f83234aa49f">
+    <Deployment runDeploymentRoot="machts_DESKTOP-EDCGG0G_2026-11-17_09_33_45" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="b26e9a9b-b1dc-454c-8cef-b02808f12d01" testId="6efb00bb-9139-b48e-a6e1-ebde5aca62e3" testName="Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio" computerName="DESKTOP-EDCGG0G" duration="00:00:02.4137470" startTime="2026-11-17T09:33:48.5778171-03:00" endTime="2026-11-17T09:33:50.9915621-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b26e9a9b-b1dc-454c-8cef-b02808f12d01">
+      <Output>
+        <StdOut>Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio_PASSED_20261117_093350720.png</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b2c4c0ff-4724-485f-a5b9-c1926abf7a9f" testId="eda4a61c-e951-1db3-6d31-0a49c23ab24e" testName="Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos" computerName="DESKTOP-EDCGG0G" duration="00:00:02.7939070" startTime="2026-11-17T09:33:43.0465999-03:00" endTime="2026-11-17T09:33:45.8403744-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2c4c0ff-4724-485f-a5b9-c1926abf7a9f">
+      <Output>
+        <StdOut>Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos_PASSED_20261117_093345542.png</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="63d99c4c-bbaf-4109-89fb-03642b5da929" testId="4d26dc9a-49b7-faf4-93b5-43455e0476d6" testName="Login_ComSenhaIncorreta_DeveExibirMensagemDeErro" computerName="DESKTOP-EDCGG0G" duration="00:00:02.7308140" startTime="2026-11-17T09:33:45.8469212-03:00" endTime="2026-11-17T09:33:48.5777357-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63d99c4c-bbaf-4109-89fb-03642b5da929">
+      <Output>
+        <StdOut>Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComSenhaIncorreta_DeveExibirMensagemDeErro_PASSED_20261117_093348324.png</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio" storage="c:\users\user\desktop\faculdade-si\ufn-testessistema\bin\debug\net10.0\ufn.testessistema.dll" id="6efb00bb-9139-b48e-a6e1-ebde5aca62e3">
+      <Execution id="b26e9a9b-b1dc-454c-8cef-b02808f12d01" />
+      <TestMethod codeBase="C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\bin\Debug\net10.0\UFN.TestesSistema.dll" adapterTypeName="executor://nunit3testexecutor/" className="UFN.TestesSistema.Tests.LoginTests" name="Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio" />
+    </UnitTest>
+    <UnitTest name="Login_ComSenhaIncorreta_DeveExibirMensagemDeErro" storage="c:\users\user\desktop\faculdade-si\ufn-testessistema\bin\debug\net10.0\ufn.testessistema.dll" id="4d26dc9a-49b7-faf4-93b5-43455e0476d6">
+      <Execution id="63d99c4c-bbaf-4109-89fb-03642b5da929" />
+      <TestMethod codeBase="C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\bin\Debug\net10.0\UFN.TestesSistema.dll" adapterTypeName="executor://nunit3testexecutor/" className="UFN.TestesSistema.Tests.LoginTests" name="Login_ComSenhaIncorreta_DeveExibirMensagemDeErro" />
+    </UnitTest>
+    <UnitTest name="Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos" storage="c:\users\user\desktop\faculdade-si\ufn-testessistema\bin\debug\net10.0\ufn.testessistema.dll" id="eda4a61c-e951-1db3-6d31-0a49c23ab24e">
+      <Execution id="b2c4c0ff-4724-485f-a5b9-c1926abf7a9f" />
+      <TestMethod codeBase="C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\bin\Debug\net10.0\UFN.TestesSistema.dll" adapterTypeName="executor://nunit3testexecutor/" className="UFN.TestesSistema.Tests.LoginTests" name="Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="6efb00bb-9139-b48e-a6e1-ebde5aca62e3" executionId="b26e9a9b-b1dc-454c-8cef-b02808f12d01" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eda4a61c-e951-1db3-6d31-0a49c23ab24e" executionId="b2c4c0ff-4724-485f-a5b9-c1926abf7a9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4d26dc9a-49b7-faf4-93b5-43455e0476d6" executionId="63d99c4c-bbaf-4109-89fb-03642b5da929" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados que não estão em uma lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos os resultados carregados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="3" executed="3" passed="3" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 5.0.0.0: Test execution started&#xD;
+Running all tests in C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\bin\Debug\net10.0\UFN.TestesSistema.dll&#xD;
+   NUnit3TestExecutor discovered 3 of 3 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos_PASSED_20261117_093345542.png&#xD;
+&#xD;
+Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComSenhaIncorreta_DeveExibirMensagemDeErro_PASSED_20261117_093348324.png&#xD;
+&#xD;
+Screenshot salvo: C:\Users\user\Desktop\faculdade-si\UFN-TestesSistema\Evidence\Screenshots\Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio_PASSED_20261117_093350720.png&#xD;
+&#xD;
+NUnit Adapter 5.0.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

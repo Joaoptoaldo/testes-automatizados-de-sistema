@@ -1,0 +1,11 @@
+﻿# Arquivos de compilação
+[Bb]in/
+[Oo]bj/
+
+# Configurações locais do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Resultados gerados na raiz do projeto
+/TestResults/
