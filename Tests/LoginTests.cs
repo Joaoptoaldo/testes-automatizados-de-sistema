@@ -30,6 +30,7 @@ public class LoginTests
     }
 
     [Test]
+    [Description("CT01 - Verifica se o login com credenciais válidas redireciona para a página de produtos")]
     public void Login_ComCredenciaisValidas_DeveAbrirPaginaDeProdutos()
     {
         _loginPage!.RealizarLogin(
@@ -49,6 +50,7 @@ public class LoginTests
     }
 
     [Test]
+    [Description("CT02 - Verifica se o login com senha incorreta exibe mensagem de erro")]
     public void Login_ComSenhaIncorreta_DeveExibirMensagemDeErro()
     {
         _loginPage!.RealizarLogin(
@@ -65,6 +67,7 @@ public class LoginTests
     }
 
     [Test]
+    [Description("CT03 - Verifica se o login com usuário bloqueado exibe mensagem de bloqueio")]
     public void Login_ComUsuarioBloqueado_DeveExibirMensagemDeBloqueio()
     {
         _loginPage!.RealizarLogin(
